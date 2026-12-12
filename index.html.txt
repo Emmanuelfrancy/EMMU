@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <title>Diabetes Prediction</title>
+</head>
+<body>
+  <h1>Diabetes Prediction</h1>
+
+  <form method="POST" action="/predict">
+    <input name="Pregnancies" placeholder="Pregnancies" required>
+    <input name="Glucose" placeholder="Glucose" required>
+    <input name="BloodPressure" placeholder="Blood Pressure" required>
+    <input name="SkinThickness" placeholder="Skin Thickness" required>
+    <input name="Insulin" placeholder="Insulin" required>
+    <input name="BMI" placeholder="BMI" required>
+    <input name="DiabetesPedigreeFunction" placeholder="Diabetes Pedigree Function" required>
+    <input name="Age" placeholder="Age" required>
+    <button type="submit">Predict</button>
+  </form>
+
+  {% if prediction %}
+    <h2>{{ prediction }}</h2>
+  {% endif %}
+</body>
+</html>
